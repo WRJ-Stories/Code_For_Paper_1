@@ -33,9 +33,6 @@ Code_For_Paper_1/
 │   │
 │   ├── meta_analysis/
 │   │   └── ap_clr_meta_analysis.R
-│   │
-│   └── microbial_network/
-│       └── network_module_analysis.R
 │
 └── FigureData.zip
     └── Source data underlying all manuscript figures
@@ -50,7 +47,6 @@ Code_For_Paper_1/
 | `dki_keystoneness/` | Calculation and analysis of microbial structural keystoneness. |
 | `feature_selection/` | Feature selection and importance assessment using Bayesian regression, LASSO, random forest–SHAP, and mRMR. |
 | `meta_analysis/` | Meta-analysis of adenoma-associated microbial features based on CLR-transformed abundance data. |
-| `microbial_network/` | Microbial interaction network construction and module-level analysis. |
 
 The analysis scripts are grouped by analytical function to facilitate navigation and reuse.
 
